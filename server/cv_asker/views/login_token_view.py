@@ -15,8 +15,8 @@ class CustomTokenObtainPairView(TokenObtainPairView):
                 key="refresh_token",
                 value=refresh,
                 httponly=True,
-                secure=True,
-                samesite="Strict",
+                secure=False, # True for HTTPS
+                samesite="Lax", # "Strict" for HTTPS
                 max_age=7 * 24 * 60 * 60  # 7 days
             )
 

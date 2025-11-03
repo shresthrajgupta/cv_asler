@@ -29,7 +29,7 @@ FRONTEND_URL = 'http://localhost:5173' if DEBUG == True else os.environ.get('FRO
 if DEBUG:
     ALLOWED_HOSTS = ["*"]   # allow everything in development
 else:
-    ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '.onrender.com']
+    ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '.onrender.com', '13.203.166.102']
 
 # Application definition
 INSTALLED_APPS = [
