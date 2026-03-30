@@ -24,32 +24,32 @@ import ProfilePage from './pages/ProfilePage.jsx';
 import PracticePage from './pages/PracticePage.jsx';
 
 const router = createBrowserRouter(
-  createRoutesFromElements(
-    <Route path="/" element={<App />}>
-      <Route index={true} path='/' element={<LoginPage />} />
-      <Route path='/login' element={<LoginPage />} />
-      <Route path='/signup' element={<SignUpPage />} />
-      <Route path='/activate/*' element={<AccountActivatedPage />} />
-      <Route path='/password-reset/*' element={<ForgotPasswordPage />} />
+    createRoutesFromElements(
+        <Route path="/" element={<App />}>
+            <Route index={true} path='/' element={<LoginPage />} />
+            <Route path='/login' element={<LoginPage />} />
+            <Route path='/signup' element={<SignUpPage />} />
+            <Route path='/activate/*' element={<AccountActivatedPage />} />
+            <Route path='/password-reset/*' element={<ForgotPasswordPage />} />
 
-      <Route path='' element={<PrivateRoute />}>
-        <Route path='/home' element={<HomePage />}></Route>
-        <Route path='/upload' element={<UploadCVPage />} />
-        <Route path='/account' element={<AccountPage />} />
-        <Route path='/profile' element={<ProfilePage />} />
-        <Route path='/delete' element={<DeleteAccountPage />} />
-        <Route path='/practice' element={<PracticePage />} />
-      </Route>
+            <Route path='' element={<PrivateRoute />}>
+                <Route path='/home' element={<HomePage />}></Route>
+                <Route path='/upload' element={<UploadCVPage />} />
+                <Route path='/account' element={<AccountPage />} />
+                <Route path='/profile' element={<ProfilePage />} />
+                <Route path='/delete' element={<DeleteAccountPage />} />
+                <Route path='/practice' element={<PracticePage />} />
+            </Route>
 
-      <Route path='*' element={<NotFoundPage />} />
-    </Route>
-  )
+            <Route path='*' element={<NotFoundPage />} />
+        </Route>
+    )
 );
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <Provider store={store}>
-      <RouterProvider router={router} />
-    </Provider>
-  </StrictMode>,
+    <StrictMode>
+        <Provider store={store}>
+            <RouterProvider router={router} />
+        </Provider>
+    </StrictMode>,
 )
